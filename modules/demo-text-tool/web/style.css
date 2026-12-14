@@ -1,0 +1,42 @@
+main{display:grid;grid-template-columns:minmax(0,1.94fr) minmax(360px,1fr);min-height:100dvh}
+.writing,aside{display:flex;flex-direction:column;min-width:0;padding:clamp(24px,4.6dvh,88px) var(--pad)}
+.writing{gap:clamp(19px,3.5dvh,56px)}
+h1{font-size:clamp(27px,2.12vw,56px)}
+.sub{margin-top:.55em;color:var(--sub)}
+.modes{display:flex;gap:clamp(12px,2.4vw,64px);border-bottom:1px solid var(--hair)}
+.modes button{display:flex;align-items:center;padding:0 0 .8em;color:var(--sub);position:relative;min-height:42px}
+.modes button::after{content:"";position:absolute;inset:auto 0 -1px;background:currentColor;height:2px;scale:0 1;transform-origin:left;transition:scale .52s var(--ease)}
+.modes button[aria-pressed=true]::after{scale:1}
+.modes button:is([aria-pressed=true],:hover){color:var(--ink)}
+#input{flex:1;min-height:34vh;resize:none;padding:1.5em;font-size:1.16em;line-height:1.88}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1em;color:var(--sub)}
+.stats span{display:grid;gap:.4em;font-size:var(--small);align-content:start}
+.stats b{font:470 clamp(26px,2.65vw,68px)/1.15 "Segoe UI Variable","Segoe UI",sans-serif;color:var(--ink);letter-spacing:-.035em;overflow-wrap:anywhere}
+aside{border-left:1px solid var(--hair)}
+.object{background-image:url(object.webp);width:clamp(62px,5vw,135px)}
+.tools{margin:var(--gap) 0;border-top:1px solid var(--hair)}
+.tools button{width:100%;display:flex;align-items:center;justify-content:space-between;min-height:clamp(51px,7.3dvh,114px);border-bottom:1px solid var(--hair);font-size:1.12em;transition:padding .44s var(--ease)}
+.tools button::after{content:"↗";font-size:1em;color:var(--quiet)}
+.tools button:hover{padding-inline:.6em;color:var(--ink);background:var(--hover)}
+.allowance{margin:auto 0 1.4em;font-size:var(--small)}
+#quota{color:var(--ink);margin-top:.3em}
+.output .main{flex:1;justify-content:space-between}
+#note{margin-top:.8em}
+body[data-mode=count] .tools::before{content:"统计随输入自动更新，复制结果可保留当前文本。";display:block;color:var(--sub);margin-top:var(--gap)}
+@media(max-width:950px){
+ main{grid-template-columns:minmax(0,1.5fr) minmax(260px,1fr)}
+ .modes{justify-content:space-between;gap:0}
+ .modes span{display:none}
+}
+@media(max-width:740px){
+ main{display:block}
+ .writing,aside{padding:20px var(--pad)}
+ .modes button{font-size:13px;min-height:38px}
+ #input{padding:1em;min-height:34svh}
+ .stats{gap:8px}
+ aside{border:none;border-top:1px solid var(--hair)}
+ .tools{display:grid;grid-template-columns:repeat(2,1fr);gap:0 1.5em}
+ .tools button{min-height:48px;font-size:14px}
+ body[data-mode=count] .tools::before{grid-column:1/-1}
+ .object{width:48px}
+}

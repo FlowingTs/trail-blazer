@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 332" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<style>#back:target ~ .front,#front:target ~ .back {display:none}</style>
+<defs>
+  <linearGradient id="paper" x2=".38" y2="1"><stop offset="0.00" stop-color="#e9fca7"/><stop offset="0.50" stop-color="#d6f184"/><stop offset="1.00" stop-color="#bddd55"/></linearGradient>
+  <linearGradient id="porcelain" x2=".38" y2="1"><stop offset="0.00" stop-color="#fff"/><stop offset="0.50" stop-color="#fcfdff"/><stop offset="1.00" stop-color="#e8ebfa"/></linearGradient>
+  <linearGradient id="edge" x2=".38" y2="1"><stop offset="0.00" stop-color="#b3c0e3"/><stop offset="0.25" stop-color="#f5f7ff"/><stop offset="0.50" stop-color="#a0abd2"/><stop offset="0.75" stop-color="#c6cfee"/><stop offset="1.00" stop-color="#929fc3"/></linearGradient>
+  <linearGradient id="carbon" x2=".38" y2="1"><stop offset="0.00" stop-color="#50536a"/><stop offset="0.50" stop-color="#232536"/><stop offset="1.00" stop-color="#121327"/></linearGradient>
+  <filter id="shadow" x="-60%" y="-60%" width="230%" height="250%" color-interpolation-filters="sRGB">
+    <feDropShadow dx="5" dy="20" stdDeviation="13" flood-color="#456214" flood-opacity=".33"/>
+    <feDropShadow dx="2" dy="5" stdDeviation="3" flood-color="#456214" flood-opacity=".25"/>
+  </filter>
+  <filter id="lift" x="-65%" y="-65%" width="240%" height="260%" color-interpolation-filters="sRGB">
+    <feDropShadow dx="5" dy="10" stdDeviation="6" flood-color="#456214" flood-opacity=".44"/>
+  </filter>
+  <linearGradient id="violet" x2=".3" y2="1"><stop stop-color="#a89bff"/><stop offset="1" stop-color="#6543ff"/></linearGradient>
+  <path id="spark" d="M0 -46Q5 -5 46 0Q5 5 0 46Q-5 5 -46 0Q-5 -5 0 -46"/>
+  <path id="play" d="M-31 -40Q-31 -55 -18 -48L48 -9Q61 -1 48 7L-18 46Q-31 53 -31 39Z"/>
+</defs>
+<g id="back"/><g id="front"/>
+<g class="back">
+  <path fill="url(#paper)" d="M0 0h600v332H0z"/>
+  
+  <g transform="translate(289 158) rotate(-10) skewX(3)" filter="url(#shadow)">
+    <rect x="-132" y="-78" width="294" height="204" rx="23" fill="#b7481d"/>
+    <rect x="-132" y="-88" width="294" height="204" rx="23" fill="#ff7b42" stroke="#ffa471" stroke-width="3"/>
+    <rect x="-151" y="-90" width="302" height="201" rx="20" fill="#111323"/>
+    <rect x="-155" y="-101" width="304" height="202" rx="20" fill="url(#carbon)" stroke="#37334a" stroke-width="3"/>
+    <path stroke="#f7fbff" stroke-width="16" stroke-dasharray="21 17" stroke-linecap="butt" d="M-146 -80H140M-146 80H140"/>
+    <path fill="url(#porcelain)" d="M-155 -58H149V57H-155Z"/>
+    <path stroke="#fff" stroke-width="3" d="M-150 56H146"/>
+    <g filter="url(#lift)" stroke-width="3">
+      <use href="#play" fill="#301e8b" y="8" x="2" stroke="#301e8b"/>
+      <use href="#play" fill="url(#violet)" stroke="#826bfb"/>
+    </g>
+  </g>
+</g>
+<g class="front">
+  <g filter="url(#lift)" transform="translate(457 67) rotate(8)">
+    <use href="#spark" y="7" x="3" fill="#222437" stroke="#222437" stroke-width="7"/>
+    <use href="#spark" fill="white" stroke="#242637" stroke-width="5"/>
+    <use href="#spark" transform="translate(36 48) scale(.41)" fill="white" stroke="#242637" stroke-width="9"/>
+  </g>
+</g>
+</svg>

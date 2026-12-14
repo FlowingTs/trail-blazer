@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skills Daily 热榜</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><div><small>GITHUB　 /　 项目趋势</small><h1>Skills Daily</h1></div>
+<div class="dates"><select id="date" aria-label="日报日期"></select><button id="refresh">刷新 ↻</button></div></header>
+<div class="bar"><nav id="groups" aria-label="领域"></nav><input type="search" placeholder="搜索本期全部项目" aria-label="搜索本期全部项目"></div>
+<div class="bar"><nav id="periods" aria-label="榜单"></nav><span id="status" role="status"></span></div>
+<div class="bar hint"><span id="caption"></span><a id="source" href="https://flowingts.github.io/skills-daily/" target="_blank" rel="noopener noreferrer">来源 · Skills Daily ↗</a></div>
+<section aria-label="项目排名"></section>
+</main>
+<script src="../../../site/js/bridge.js" data-module="skills-daily"></script>
+<script src="snapshot.js"></script><script src="parse.js"></script><script src="app.js"></script>
+</html>

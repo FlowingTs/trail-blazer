@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>短片方案生成器 · Trail Blazer</title>
+<link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="editor">
+  <aside class="library reveal">
+    <div class="line"><h2>风格库</h2><small id="count"></small></div>
+    <div class="filters">
+      <label class="query"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg><input type="search" id="find" aria-label="搜索风格" placeholder="搜索风格"></label>
+      <select id="cat" aria-label="分类"><option value="">全部分类</option></select>
+    </div>
+    <div id="list" aria-label="风格列表"></div>
+  </aside>
+  <section id="stage" class="reveal">
+    <div class="line viewer">
+      <h2>风格预览</h2>
+      <div class="line jog">
+        <button id="prev" aria-label="上一个风格"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <span id="position"></span>
+        <button id="next" aria-label="下一个风格"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div id="hero">
+      <button type="button" id="monitor" aria-label="放大参考画面">
+        <img id="still" alt="">
+        <svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+      </button>
+      <div class="caption" aria-live="polite"><small id="type"></small><h1 id="name"></h1><p id="tip"></p></div>
+      <section id="rhythm" aria-label="分镜节奏">
+        <div class="line"><h3>分镜节奏</h3><small id="spec"></small></div>
+        <div id="beats" role="group" aria-label="查看各段分镜"></div>
+        <p id="shot" aria-live="polite"></p>
+      </section>
+    </div>
+    <p id="nothing" hidden>未找到匹配的风格。<button class="link" id="reset">清除筛选 ↗</button></p>
+  </section>
+  <form id="brief" class="reveal">
+    <div class="line"><h2>创作需求</h2><button type="button" class="link" id="sample">填入示例 ↗</button></div>
+    <label>短片主题<input id="topic" placeholder="留空生成通用模板" maxlength="240"></label>
+    <div class="cols"><label>目标观众<input id="aud" placeholder="普通观众"></label>
+      <label>片长（秒）<input type="number" id="dur" min="10" max="300" required value="45"></label></div>
+    <fieldset><legend>画幅</legend><div id="ratio" class="formats">
+      <label><input type="radio" name="ratio" value="16:9 横屏" checked><span></span>16:9</label>
+      <label><input type="radio" name="ratio" value="9:16 竖屏"><span></span>9:16</label>
+      <label><input type="radio" name="ratio" value="1:1 方形"><span></span>1:1</label>
+    </div></fieldset>
+    <label>声音<select id="sound"><option>中文旁白与字幕</option><option>无旁白，音乐与字幕</option><option>纯环境声</option><option>英文旁白与字幕</option></select></label>
+    <label>重点、素材与限制<textarea rows="3" id="notes" placeholder="例如，只用实拍素材，结尾出现品牌口号"></textarea></label>
+    <label>交给 Agent 做什么<select id="goal"><option>只交付方案和分镜</option><option>先确认分镜，再制作成片</option><option>直接制作成片</option></select></label>
+    <button type="submit" class="main">生成 Agent 方案<svg viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></button>
+    <footer>目录与样片 © LemoLab　<a href="vendor/LICENSE.txt" target="_blank" rel="noopener">来源与许可</a></footer>
+  </form>
+</main>
+<article hidden id="result" class="reveal">
+  <aside class="outline-nav">
+    <button id="back" class="link">←　修改需求</button>
+    <div id="poster"></div>
+    <h2 id="result-name"></h2><p id="summary"></p>
+    <nav id="chapters" aria-label="任务书目录"></nav>
+  </aside>
+  <section class="manuscript">
+    <div class="line"><h1>Agent 任务书</h1><small>Markdown</small></div>
+    <p>可直接编辑，完成后复制或下载给 Agent。</p>
+    <textarea id="text" aria-label="可编辑的方案" spellcheck="false"></textarea>
+    <div class="line actions"><small role="status" id="msg"></small><button class="outline" id="save">下载 .md ↓</button><button id="copy" class="main">复制方案</button></div>
+  </section>
+</article>
+<dialog id="enlarge" aria-label="参考画面"><button aria-label="收起参考画面">×</button><img alt=""></dialog>
+<script src="../../../site/js/bridge.js" data-module="opuscar"></script>
+<script src="vendor/styles.js"></script><script src="plan.js"></script><script src="app.js"></script>
+</body>
+</html>

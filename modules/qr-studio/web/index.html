@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>二维码生成器 · Trail Blazer</title>
+<link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+<div class="controls reveal">
+<div><h1 data-panel="二维码设置">二维码生成器</h1>
+<header><span>仅在本机处理</span><span id="quota"></span></header></div>
+<form id="controls">
+<label for="input">网址或文字</label>
+<textarea id="input" placeholder="粘贴网址或输入文字" rows="8" maxlength="2400"></textarea>
+<div class="fields">
+<label>图片尺寸<select id="size"><option value="512">512 px</option><option selected value="1024">1024 px</option><option value="2048">2048 px</option></select></label>
+<label>纠错等级<select id="level"><option value="L">低 · L</option><option selected value="M">中 · M</option><option value="Q">较高 · Q</option><option value="H">高 · H</option></select></label>
+</div>
+<div><button class="main" type="submit" id="run">生成二维码<svg viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></button>
+<p id="note" role="status"></p>
+</div></form>
+<footer class="line"><span>qrcode-generator 1.4.4</span><a target="_blank" rel="noopener" href="./vendor/LICENSE.txt">开源许可</a></footer>
+</div>
+<section class="reveal" id="viewer" aria-label="处理结果">
+<div class="line"><h2 id="result" aria-live="polite">预览</h2><small>PNG</small></div>
+<div class="bed">
+<p id="empty"><span class="object" aria-hidden="true"></span>生成后在这里预览二维码</p>
+<div id="preview"></div>
+</div>
+<div class="output">
+<button type="button" class="outline" id="copy" hidden>复制结果</button>
+<a id="download" class="button" download="qrcode.png" hidden>下载 PNG<svg viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M3 16v5h18v-5"/></svg></a>
+</div>
+</section>
+</main>
+<script src="../../../site/js/bridge.js" data-module="qr-studio"></script>
+<script src="./vendor/engine.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>

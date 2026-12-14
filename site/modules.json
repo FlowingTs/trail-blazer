@@ -1,0 +1,251 @@
+{
+  "generatedAt": "2026-12-14T02:50:05.500Z",
+  "generator": "scripts/build-registry.js",
+  "count": 7,
+  "modules": [
+    {
+      "id": "demo-text-tool",
+      "name": "文本工具",
+      "version": "0.1.0",
+      "summary": "统计字数、转换大小写、按行去重和排序。",
+      "status": "active",
+      "entry": "/trail-blazer/modules/demo-text-tool/web/index.html",
+      "icon": "/trail-blazer/modules/demo-text-tool/assets/icon.svg",
+      "shortcuts": [
+        {
+          "id": "count",
+          "name": "字数统计",
+          "summary": "统计字数、行数与不重复行数",
+          "cover": "/trail-blazer/modules/demo-text-tool/assets/count.svg"
+        },
+        {
+          "id": "case",
+          "name": "大小写转换",
+          "summary": "批量转换英文字母大小写",
+          "cover": "/trail-blazer/modules/demo-text-tool/assets/case.svg"
+        },
+        {
+          "id": "dedupe",
+          "name": "行去重",
+          "summary": "删除重复行，保留原顺序",
+          "cover": "/trail-blazer/modules/demo-text-tool/assets/dedupe.svg"
+        },
+        {
+          "id": "sort",
+          "name": "行排序",
+          "summary": "按升序或降序整理文本行",
+          "cover": "/trail-blazer/modules/demo-text-tool/assets/sort.svg"
+        }
+      ],
+      "category": "文本处理",
+      "cover": "/trail-blazer/modules/demo-text-tool/assets/count.svg",
+      "layeredCover": true,
+      "featured": false,
+      "added": "2026-12-06",
+      "usage": [
+        "粘贴需要处理的文字，立即查看统计。",
+        "选择转换、去重或排序功能。切换功能不会清空文字。",
+        "统计不限次，每次转换计一次。关闭前请复制结果。"
+      ],
+      "source": null,
+      "guestQuota": {
+        "limit": 3,
+        "unit": "次/天"
+      },
+      "download": null,
+      "owner": "项目发起人"
+    },
+    {
+      "id": "image-resize",
+      "name": "图片缩放",
+      "version": "0.1.0",
+      "summary": "按比例调整图片尺寸，导出 PNG 或 JPEG。",
+      "status": "active",
+      "entry": "/trail-blazer/modules/image-resize/web/index.html",
+      "icon": null,
+      "shortcuts": [],
+      "category": "图片处理",
+      "cover": "/trail-blazer/modules/image-resize/assets/cover.svg",
+      "layeredCover": true,
+      "featured": false,
+      "added": "2026-12-12",
+      "usage": [
+        "选择一张 PNG、JPEG 或 WebP 图片，文件最大 20 MB。",
+        "输入宽度或高度，另一边会按原图比例同步。",
+        "选择输出格式，点击「调整尺寸」。预览后下载新图，原文件不变。"
+      ],
+      "source": {
+        "repo": "https://github.com/jamsinclair/jSquash",
+        "kind": "wasm",
+        "version": "2.1.1",
+        "author": "Jamie Sinclair / Squoosh / PistonDevelopers",
+        "license": "Apache-2.0 + MIT",
+        "changes": "使用 @jsquash/resize 的 Squoosh 缩放内核。调整 JS 加载方式，内嵌原始 WASM，提供等比缩放和本机导出。",
+        "notice": "/trail-blazer/modules/image-resize/web/vendor/LICENSE.txt"
+      },
+      "guestQuota": {
+        "limit": 3,
+        "unit": "次/天"
+      },
+      "download": null,
+      "owner": "Trail Blazer"
+    },
+    {
+      "id": "opuscar",
+      "name": "短片方案生成器",
+      "version": "0.1.0",
+      "summary": "选一种影像风格，生成可交给 Agent 的分镜方案。",
+      "status": "active",
+      "entry": "/trail-blazer/modules/opuscar/web/index.html",
+      "icon": null,
+      "shortcuts": [],
+      "category": "创意设计",
+      "cover": "/trail-blazer/modules/opuscar/assets/cover.svg",
+      "layeredCover": true,
+      "featured": true,
+      "added": "2026-12-12",
+      "usage": [
+        "从 15 类风格中选择一种，可按中英文名称搜索。",
+        "填写主题和素材，或留空生成可重复使用的模板。",
+        "预览并复制方案或下载 Markdown，交给 Agent。默认只生成方案，制作成片需切换交付目标。"
+      ],
+      "source": {
+        "repo": "https://github.com/lemomo-ai/lemo-opuscar",
+        "kind": "static",
+        "version": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+        "author": "Lemomo · LemoLab",
+        "license": "MIT + CC BY 4.0",
+        "changes": "提取风格目录与部分原图。独立编写镜头提示和 Agent 任务模板，未打包上游指南或渲染工具。",
+        "notice": "/trail-blazer/modules/opuscar/web/vendor/LICENSE.txt"
+      },
+      "guestQuota": null,
+      "download": null,
+      "owner": "Trail Blazer"
+    },
+    {
+      "id": "qr-studio",
+      "name": "二维码生成器",
+      "version": "0.1.0",
+      "summary": "将网址或文字生成二维码，保存为 PNG。",
+      "status": "active",
+      "entry": "/trail-blazer/modules/qr-studio/web/index.html",
+      "icon": null,
+      "shortcuts": [],
+      "category": "实用工具",
+      "cover": "/trail-blazer/modules/qr-studio/assets/cover.svg",
+      "layeredCover": true,
+      "featured": true,
+      "added": "2026-12-12",
+      "usage": [
+        "输入网址或文字，支持中文和表情。",
+        "选择图片尺寸与纠错等级，点击「生成二维码」。",
+        "检查预览后下载 PNG。较长的内容需要更大的尺寸。"
+      ],
+      "source": {
+        "repo": "https://github.com/kazuhikoarase/qrcode-generator",
+        "kind": "native",
+        "version": "1.4.4",
+        "author": "Kazuhiko Arase",
+        "license": "MIT",
+        "changes": "沿用原生编码脚本，压缩排版。新增 UTF-8 输入、画布渲染、留白和 PNG 导出。",
+        "notice": "/trail-blazer/modules/qr-studio/web/vendor/LICENSE.txt"
+      },
+      "guestQuota": {
+        "limit": 3,
+        "unit": "次/天"
+      },
+      "download": null,
+      "owner": "Trail Blazer"
+    },
+    {
+      "id": "skills-daily",
+      "name": "Skills Daily 热榜",
+      "version": "0.1.0",
+      "summary": "GitHub 上的 Skills、MCP 和 AIGC 涨星榜与潜力榜。",
+      "status": "active",
+      "entry": "/trail-blazer/modules/skills-daily/web/index.html",
+      "icon": "/trail-blazer/modules/skills-daily/assets/cover.svg",
+      "shortcuts": [],
+      "category": "AI 探索",
+      "cover": "/trail-blazer/modules/skills-daily/assets/cover.svg",
+      "featured": true,
+      "added": "2026-12-14",
+      "usage": [
+        "选择领域，切换日榜、周榜、月榜、总榜或潜力榜。",
+        "搜索本期项目，点击仓库名在 GitHub 查看详情。",
+        "查看榜单日期，可切换往期。无法联网时显示本地数据。"
+      ],
+      "source": null,
+      "guestQuota": null,
+      "download": null,
+      "owner": "Trail Blazer"
+    },
+    {
+      "id": "soundtrack",
+      "name": "声轨音乐",
+      "version": "0.1.0",
+      "summary": "选择本地音频，播放音乐并管理临时队列。",
+      "status": "active",
+      "entry": "/trail-blazer/modules/soundtrack/web/index.html",
+      "icon": null,
+      "shortcuts": [],
+      "category": "音乐音频",
+      "cover": "/trail-blazer/modules/soundtrack/assets/cover.svg",
+      "layeredCover": true,
+      "featured": true,
+      "added": "2026-12-12",
+      "usage": [
+        "选择一首或多首本地音频。",
+        "文件仅在本机播放，关闭工具后清空队列。"
+      ],
+      "source": {
+        "repo": "https://github.com/LiuKay/musicdl-soundtrack",
+        "kind": "hybrid",
+        "version": "0.10.0",
+        "author": "Kaybee · LiuKay",
+        "license": "MIT",
+        "changes": "基于 fa5ddb4d。保留原版 Web 界面，改为按需启动，默认搜索酷我和 Jamendo，关闭自动更新检查。新增使用原版媒体控制组件的离线播放队列。",
+        "notice": "/trail-blazer/modules/soundtrack/web/vendor/LICENSE.txt"
+      },
+      "guestQuota": null,
+      "download": null,
+      "owner": "Trail Blazer",
+      "localPlaybackOnly": true
+    },
+    {
+      "id": "table-convert",
+      "name": "CSV 转 JSON",
+      "version": "0.1.0",
+      "summary": "粘贴表格或导入 CSV，转换为 JSON 文件。",
+      "status": "active",
+      "entry": "/trail-blazer/modules/table-convert/web/index.html",
+      "icon": null,
+      "shortcuts": [],
+      "category": "数据处理",
+      "cover": "/trail-blazer/modules/table-convert/assets/cover.svg",
+      "layeredCover": true,
+      "featured": false,
+      "added": "2026-12-12",
+      "usage": [
+        "选择 UTF-8 编码的 CSV、TSV 文件，或直接粘贴表格。",
+        "按需设置分隔符及首行标题。含前导零的字段保留为字符串。",
+        "点击「转换为 JSON」并复制结果或下载文件。"
+      ],
+      "source": {
+        "repo": "https://github.com/mholt/PapaParse",
+        "kind": "static",
+        "version": "5.7.1",
+        "author": "Matthew Holt",
+        "license": "MIT",
+        "changes": "原样使用上游浏览器发行包。新增中文表格导入、首行校验和 JSON 预览与导出。",
+        "notice": "/trail-blazer/modules/table-convert/web/vendor/LICENSE.txt"
+      },
+      "guestQuota": {
+        "limit": 3,
+        "unit": "次/天"
+      },
+      "download": null,
+      "owner": "Trail Blazer"
+    }
+  ]
+}

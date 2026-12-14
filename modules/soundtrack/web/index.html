@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>声轨音乐 · Trail Blazer</title>
+<link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="home" class="reveal">
+  <figure aria-hidden="true">
+    <div class="object"></div>
+    <div id="levels"></div>
+  </figure>
+  <div class="desk">
+  <header>
+    <div>
+      <h1 lang="en">Soundtrack</h1>
+      <p>选择设备上的音乐，建立临时播放队列。</p><small id="status">网页版仅支持本地播放，音频不会上传。</small>
+    </div>
+  </header>
+  <section aria-labelledby="local">
+    <div class="line">
+      <h2 id="local">本地播放</h2>
+      <button id="choose" type="button" class="outline">＋　选择音频</button>
+      <input id="files" type="file" hidden multiple accept="audio/*,.flac,.m4a,.wav,.ogg,.mp3">
+    </div>
+    <p id="message" role="status">可一次选择多首，文件只在本机播放。</p>
+    <div id="player" hidden>
+      <strong id="title"></strong>
+      <audio controls preload="metadata" id="audio"></audio>
+      <div id="transport" hidden>
+        <div class="line timeline"><small id="elapsed">0:00</small><input id="seek" type="range" value="0" min="0" max="1" step=".1" aria-label="播放进度"><small id="total">0:00</small></div>
+        <div class="line buttons">
+          <button id="previous" aria-label="上一首"><svg viewBox="0 0 24 24"><path d="M5 5v14m14-14L8 12l11 7Z"/></svg></button>
+          <button id="play" aria-label="播放"><svg viewBox="0 0 24 24"><path d="M7 4v16l12-8Z"/><path d="M7 4v16M17 4v16"/></svg></button>
+          <button id="next" aria-label="下一首"><svg viewBox="0 0 24 24"><path d="M19 5v14M5 5l11 7-11 7Z"/></svg></button>
+          <label class="volume"><svg viewBox="0 0 24 24"><path d="M2 9h4l5-5v16l-5-5H2zm13-1q4 4 0 8m3-11q7 7 0 14"/></svg><input id="volume" type="range" min="0" max="1" step=".01" value="1" aria-label="音量"></label>
+        </div>
+      </div>
+      <ol id="tracks"></ol>
+    </div>
+  </section>
+  <footer>请仅下载和使用已获授权的音乐。<a target="_blank" rel="noopener" href="./vendor/LICENSE.txt">MIT 许可</a></footer>
+  </div>
+</main>
+
+<script src="../../../site/js/bridge.js" data-module="soundtrack"></script>
+<script src="./vendor/media-controls.js"></script>
+<script src="./app.js"></script><script src="player.js"></script>
+</body>
+</html>

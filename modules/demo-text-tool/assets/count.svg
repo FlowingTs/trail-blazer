@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 332" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<style>#back:target ~ .front,#front:target ~ .back {display:none}</style>
+<defs>
+  <linearGradient id="paper" x2=".38" y2="1"><stop offset="0.00" stop-color="#527dff"/><stop offset="0.50" stop-color="#3159ff"/><stop offset="1.00" stop-color="#1639df"/></linearGradient>
+  <linearGradient id="porcelain" x2=".38" y2="1"><stop offset="0.00" stop-color="#fff"/><stop offset="0.50" stop-color="#fcfdff"/><stop offset="1.00" stop-color="#e8ebfa"/></linearGradient>
+  <linearGradient id="edge" x2=".38" y2="1"><stop offset="0.00" stop-color="#b3c0e3"/><stop offset="0.25" stop-color="#f5f7ff"/><stop offset="0.50" stop-color="#a0abd2"/><stop offset="0.75" stop-color="#c6cfee"/><stop offset="1.00" stop-color="#929fc3"/></linearGradient>
+  <linearGradient id="carbon" x2=".38" y2="1"><stop offset="0.00" stop-color="#50536a"/><stop offset="0.50" stop-color="#232536"/><stop offset="1.00" stop-color="#121327"/></linearGradient>
+  <filter id="shadow" x="-60%" y="-60%" width="230%" height="250%" color-interpolation-filters="sRGB">
+    <feDropShadow dx="5" dy="20" stdDeviation="13" flood-color="#061783" flood-opacity=".33"/>
+    <feDropShadow dx="2" dy="5" stdDeviation="3" flood-color="#061783" flood-opacity=".25"/>
+  </filter>
+  <filter id="lift" x="-65%" y="-65%" width="240%" height="260%" color-interpolation-filters="sRGB">
+    <feDropShadow dx="5" dy="10" stdDeviation="6" flood-color="#061783" flood-opacity=".44"/>
+  </filter>
+  <linearGradient id="key" x2=".9" y2=".5"><stop stop-color="#b5ccff"/><stop offset=".3" stop-color="#6895fa"/><stop offset=".6" stop-color="#9fc5ff"/><stop offset="1" stop-color="#507ce2"/></linearGradient>
+  <linearGradient id="lime" x2=".5" y2="1"><stop stop-color="#f4ffac"/><stop offset="1" stop-color="#b3fa32"/></linearGradient>
+  <path id="type" fill-rule="evenodd" d="M166 242 224 81h44l58 161h-40l-10-32h-61l-10 32zm58-62h43l-21-66zM331 163q4-38 53-38 51 0 51 43v74h-33v-15q-11 18-38 18-36 0-36-34 0-30 41-36l32-5v-5q0-15-18-15-16 0-19 13zm70 27-22 4q-18 3-18 15 0 11 15 11 25 0 25-25z"/>
+  <path id="pointer" d="M0 0v85l23-20 16 33 20-10-17-32 33-4Z"/>
+</defs>
+<g id="back"/><g id="front"/>
+<g class="back">
+  <path fill="url(#paper)" d="M0 0h600v332H0z"/>
+  <path d="M0 78h600M0 242h600M154 0v332M446 0v332" stroke="white" stroke-opacity=".42" stroke-dasharray="7 7" stroke-width="1.5"/>
+  <path d="M154 78h292v164H154z" stroke="white" stroke-opacity=".6" stroke-width="1.8"/>
+  <path fill="white" stroke="#3962ee" stroke-width="2" d="M147 71h14v14h-14zM439 71h14v14h-14zM147 235h14v14h-14zM439 235h14v14h-14z"/>
+  <g filter="url(#shadow)" transform="translate(-5 -8)" stroke-width="4">
+    <g fill="url(#key)" stroke="url(#key)">
+      <use href="#type" x="8" y="16"/>
+      <use href="#type" x="7" y="14"/>
+      <use href="#type" x="6" y="12"/>
+      <use href="#type" x="5" y="10"/>
+      <use href="#type" x="4" y="8"/>
+      <use href="#type" x="3" y="6"/>
+      <use href="#type" x="2" y="4"/>
+      <use href="#type" x="1" y="2"/>
+    </g>
+    <use href="#type" fill="url(#porcelain)" stroke="white"/>
+  </g>
+</g>
+<g class="front">
+  <g transform="translate(390 180) rotate(-12)" stroke-width="7" filter="url(#lift)">
+    <use href="#pointer" x="4" y="9" stroke="#16265e" fill="#23375b"/>
+    <use href="#pointer" x="2" y="5" stroke="#192750" fill="#56a61f"/>
+    <use href="#pointer" fill="url(#lime)" stroke="#202743"/>
+    <path stroke="#fffec9" stroke-width="3" d="M6 66V11l52 36"/>
+  </g>
+</g>
+</svg>

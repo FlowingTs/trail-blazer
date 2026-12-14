@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 842 110" fill="#f5f5f5" fill-rule="evenodd">
+  <title>Trail Blazer™</title>
+  <!-- Static glass and silver when the live WebGL material is unavailable. -->
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#bbb" stop-opacity=".78"/>
+      <stop offset=".26" stop-color="#999" stop-opacity=".53"/>
+      <stop offset=".28" stop-color="#eee"/>
+      <stop offset=".31" stop-color="#646464"/>
+      <stop offset=".36" stop-color="#dedede"/>
+      <stop offset=".67" stop-color="#aaa"/>
+      <stop offset=".79" stop-color="#828282"/>
+      <stop offset=".87" stop-color="#d7d7d7"/>
+      <stop offset="1" stop-color="#aaa"/>
+    </linearGradient>
+    <radialGradient id="star">
+      <stop stop-color="white"/><stop offset=".50" stop-color="#888"/><stop offset=".86" stop-color="white"/>
+    </radialGradient>
+  </defs>
+  <style>
+    path { fill: url(#silver); stroke: #d9d9d9; stroke-width: .7 }
+    path#north { fill: url(#star) }
+    path#tm { fill: #eee; stroke: none }
+  </style>
+  <path id="capital-t" d="M6 6H103L97 21H60V104H42V21H1Z"/>
+  <path id="r" transform="translate(78 0)" d="M0 31.5H16.5V45C22 34 33 29 50 30.5L46 47C27 45 17 54 17 70V104H0Z"/>
+  <path id="a" transform="translate(128 0)" d="M42 30C56 30 66 34 73 42V31.5H90V104H73V94C66 101 55 105.5 42 105.5C17 105.5 0 90 0 68C0 46 17.5 30 42 30Z M45 44.5C29 44.5 17.5 54.5 17.5 68C17.5 81 29 91 45 91C61 91 72.5 81.5 72.5 68C72.5 54.5 61 44.5 45 44.5Z"/>
+  <path id="i" d="M233 33H250.5V104H233Z"/>
+  <path id="north" d="M241.75 1C243.9 9.5 246.5 12.1 255.5 14C246.5 16.1 243.9 18.5 241.75 27.5C239.5 18.5 237 16.1 228 14C237 12.1 239.5 9.5 241.75 1Z"/>
+  <path id="l" transform="translate(266 0)" d="M0 9L17.5 4V104H0Z"/>
+  <path id="capital-b" transform="translate(332 0)" d="M0 6H49C73 6 86 15.5 86 31.5C86 42 80 49 70 52.5C84 56 91 64 91 76.5C91 94 76 104 51 104H0Z M18 20.5V46H47C60 46 67 41 67 33C67 25 60 20.5 47 20.5Z M18 60V89.5H50C65 89.5 72 84 72 75C72 66 64 60 49 60Z"/>
+  <path id="l2" transform="translate(437 0)" d="M0 9L17.5 4V104H0Z"/>
+  <path id="a2" transform="translate(468 0)" d="M42 30C56 30 66 34 73 42V31.5H90V104H73V94C66 101 55 105.5 42 105.5C17 105.5 0 90 0 68C0 46 17.5 30 42 30Z M45 44.5C29 44.5 17.5 54.5 17.5 68C17.5 81 29 91 45 91C61 91 72.5 81.5 72.5 68C72.5 54.5 61 44.5 45 44.5Z"/>
+  <path id="z" transform="translate(570 0)" d="M4 31.5H76V43L25 90H79L74 104H0V92L50 45.5H0Z"/>
+  <path id="e" transform="translate(656 0)" d="M84 72.5H18C20 84.5 30 92 44 92C55 92 63 88.5 68 81L82.5 87.5C75.5 99 62 105.5 43.5 105.5C17 105.5 0 90 0 68C0 46 17.5 30 43 30C68 30 84.5 45.5 84.5 66C84.5 68.5 84.5 70 84 72.5Z M18.5 60.5H67C65 50 56 43.5 43 43.5C30.5 43.5 21 50 18.5 60.5Z"/>
+  <path id="r2" transform="translate(752 0)" d="M0 31.5H16.5V45C22 34 33 29 50 30.5L46 47C27 45 17 54 17 70V104H0Z"/>
+  <path id="tm" transform="translate(122 0)" d="M689 6H700V8.6H696V19H693V8.6H689Z M702 6H705.4L709.6 14.8L713.6 6H717V19H714.3V10.6L710.7 18.7H708.5L704.7 10.6V19H702Z"/>
+</svg>

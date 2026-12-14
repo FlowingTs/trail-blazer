@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 332" fill="none">
+<path fill="#ffdf82" d="M0 0h600v332H0z"/>
+<defs>
+  <linearGradient id="key" x2=".3" y2="1"><stop stop-color="#fffef7"/><stop offset="1" stop-color="#fff4ce"/></linearGradient>
+  <linearGradient id="side" x2="1" y2="0"><stop stop-color="#ffd66d"/><stop offset=".85" stop-color="#d98703"/><stop offset="1" stop-color="#f5ac1b"/></linearGradient>
+  <g id="cap">
+    <rect x="-78" y="-48" width="163" height="140" rx="27" fill="#ce8612" opacity=".37"/>
+    <rect x="-80" y="-63" width="160" height="145" rx="25" fill="url(#side)" stroke="#1c1922" stroke-width="4"/>
+    <rect x="-80" y="-80" width="160" height="145" rx="25" fill="url(#key)" stroke="#1c1922" stroke-width="4"/>
+    <rect x="-70" y="-71" width="140" height="126" rx="20" stroke="#ebdab1" stroke-width="2"/>
+  </g>
+</defs>
+<g transform="translate(161 183) rotate(-12)"><use href="#cap"/>
+  <path transform="translate(-224 -110) scale(.59)" fill-rule="evenodd" fill="#191916" d="M331 163q4-38 53-38 51 0 51 43v74h-33v-15q-11 18-38 18-36 0-36-34 0-30 41-36l32-5v-5q0-15-18-15-16 0-19 13zm70 27-22 4q-18 3-18 15 0 11 15 11 25 0 25-25z"/>
+</g>
+<g transform="translate(436 146) rotate(10)"><use href="#cap"/>
+  <path fill-rule="evenodd" fill="#191916" d="M-47 39-13-54h26l34 93H24l-6-18h-36l-6 18zm34-35h26L0-35z"/>
+</g>
+<path stroke="#191916" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" d="M267 148h63l-18-18m18 49h-63l18 18"/>
+</svg>

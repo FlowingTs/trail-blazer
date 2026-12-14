@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSV 转 JSON · Trail Blazer</title>
+<link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+<div class="controls reveal">
+<div><h1 data-panel="导入表格">CSV 转 JSON</h1>
+<header><span>仅在本机处理</span><span id="quota"></span></header></div>
+<form id="controls">
+<label class="drop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M3 15v5h18v-5"/></svg>
+<b>导入 CSV 或 TSV<span>，或拖放到这里</span></b>
+<small>UTF-8 编码，最大 2 MB</small>
+<input id="file" aria-label="导入表格" type="file" accept=".csv,.tsv,.txt">
+</label>
+<div><div class="line"><label for="input">表格内容</label><button class="link" id="sample" type="button">填入示例 ↗</button></div>
+<textarea id="input" rows="5" placeholder="姓名,城市&#10;小林,上海"></textarea></div>
+<div class="fields">
+<label>分隔符<select id="delimiter"><option value="">自动识别</option><option value=",">逗号</option><option value="tab">制表符</option><option value=";">分号</option></select></label>
+<label class="check"><input type="checkbox" id="header" checked> 首行是标题</label></div>
+<div><button class="main" type="submit" id="run">转换为 JSON<svg viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></button>
+<p id="note" role="status"></p>
+</div></form>
+<footer class="line"><span>papaparse 5.7.1</span><a target="_blank" rel="noopener" href="./vendor/LICENSE.txt">开源许可</a></footer>
+</div>
+<section class="reveal" id="viewer" aria-label="处理结果">
+<div class="line"><h2 id="result" aria-live="polite">预览</h2><small>JSON</small></div>
+<div class="bed">
+<p id="empty"><span class="object" aria-hidden="true"></span>转换后在这里预览 JSON</p>
+<div id="preview"></div>
+</div>
+<div class="output">
+<button type="button" class="outline" id="copy" hidden>复制结果</button>
+<a id="download" class="button" download="table.json" hidden>下载 JSON<svg viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M3 16v5h18v-5"/></svg></a>
+</div>
+</section>
+</main>
+<script src="../../../site/js/bridge.js" data-module="table-convert"></script>
+<script src="./vendor/engine.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>

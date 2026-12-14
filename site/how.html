@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使用帮助 · Trail Blazer</title>
+<meta name="description" content="在 Trail Blazer 了解工具使用、游客次数、下载和接入方法。">
+<link rel="stylesheet" href="/trail-blazer/site/style.css">
+<script src="/trail-blazer/site/js/theme.js"></script>
+</head>
+<body>
+<header id="top"></header>
+<main id="main" data-page="how">
+<div class="reading">
+  <h1>使用帮助</h1>
+  <details id="start" open>
+    <summary>怎样找到并打开工具？</summary>
+    <p>在<a href="/trail-blazer/site/index.html">工具箱</a>搜索名称或功能，点击卡片或「打开工具」直接使用。进入「详情」可看操作说明、开源来源和快捷功能。按下星标，可以在这台设备的「我的收藏」里找到它。按 / 或 Ctrl + K 快速搜索，按 Esc 返回列表。</p>
+  </details>
+  <details id="identity">
+    <summary>使用次数用完了怎么办？</summary>
+    <p>每个工具分别计算当天的游客次数。用完后，点击工具窗口上方的「登录」，就能在保留当前输入的情况下继续。登录后不限次。</p>
+    <p>当前为本机体验，身份和次数仅保存在此浏览器。退出后恢复当天剩余的游客次数。清除站点数据也会清掉本机收藏。</p>
+  </details>
+  <details id="download">
+    <summary>哪些工具能下载？</summary>
+    <p>在<a href="/trail-blazer/site/catalog.html?filter=downloads">目录与下载</a>选择「可下载」，登录后可以下载对应的安装包。标记「仅网页版」或「待上传」的工具可直接在浏览器中使用。</p>
+  </details>
+  <details id="services">
+    <summary>「可选本机服务」是什么意思？</summary>
+    <p>这类工具可在浏览器独立使用基础功能。打开需要本机服务的功能后，工具箱会尝试启动已经安装的配套程序。联网功能会向你选择的来源发送查询，请遵守相应平台的使用条款。</p>
+  </details>
+  <details id="results">
+    <summary>关闭工具后还能找回内容吗？</summary>
+    <p>关闭会结束当前操作。请先复制或导出结果。新窗口会单独打开工具，不会自动带入当前内容。</p>
+  </details>
+  <details id="add">
+    <summary>开发者怎样接入新工具？</summary>
+    <ol>
+      <li>把 <code>modules/_template</code> 复制成独立目录，目录名与 <code>module.json</code> 的 id 保持一致。</li>
+      <li>填写名称、简介等字段，修改 <code>web/index.html</code> 中的 <code>data-module</code>，写好页面和 README。</li>
+      <li>在项目根目录运行 <code>node scripts/build-registry.js</code>。它先检查，再更新列表。有错误时保留原列表。只检查可运行 <code>node scripts/verify.js</code>。</li>
+      <li>刷新首页和目录，打开新工具试用，再断网测试独立网页版。</li>
+    </ol>
+
+
+  </details>
+</div>
+
+</main>
+<footer id="footer"></footer>
+<noscript>需要启用 JavaScript 才能打开工具。</noscript>
+<script src="/trail-blazer/site/js/bridge.js"></script>
+<script src="/trail-blazer/site/js/panel.js"></script>
+<script src="/trail-blazer/site/js/site.js"></script>
+<script src="/trail-blazer/site/js/catalog.js"></script>
+</body>
+</html>

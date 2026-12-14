@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 332" fill="none">
+<path fill="#ddd6ff" d="M0 0h600v332H0z"/>
+<defs>
+  <g id="sheet" stroke="#1b1744" stroke-linejoin="round" stroke-width="4">
+    <path d="M-143 0v11Q-143 18-132 23L-18 80Q0 89 18 80L132 23Q143 18 143 11V0Z" fill="#5043bb"/>
+    <path d="M-135-11-18-69Q0-78 18-69L135-11Q152-2 135 8L18 66Q0 75-18 66L-135 8Q-152-2-135-11Z"/>
+  </g>
+</defs>
+<path fill="#b9aaf8" d="M165 230 300 163 457 241 322 308Z"/>
+<use href="#sheet" x="300" y="214" fill="#9283ea"/>
+<use href="#sheet" x="300" y="162" fill="#aea1ff"/>
+<use href="#sheet" x="300" y="110" fill="#f9f7ff"/>
+<path d="m238 106 75-37m-45 52 75-37m-45 52 46-23" stroke="#7965e2" stroke-width="10" stroke-linecap="round"/>
+<circle cx="418" cy="207" r="45" fill="#181431" stroke="#181431" stroke-width="4"/>
+<path d="M397 207h42" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+</svg>

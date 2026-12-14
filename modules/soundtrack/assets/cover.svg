@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 332" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<style>#back:target ~ .front,#front:target ~ .back {display:none}</style>
+<defs>
+  <linearGradient id="paper" x2=".38" y2="1"><stop offset="0.00" stop-color="#ffc6ab"/><stop offset="0.50" stop-color="#ff977c"/><stop offset="1.00" stop-color="#fa7154"/></linearGradient>
+  <linearGradient id="porcelain" x2=".38" y2="1"><stop offset="0.00" stop-color="#fff"/><stop offset="0.50" stop-color="#fcfdff"/><stop offset="1.00" stop-color="#e8ebfa"/></linearGradient>
+  <linearGradient id="edge" x2=".38" y2="1"><stop offset="0.00" stop-color="#b3c0e3"/><stop offset="0.25" stop-color="#f5f7ff"/><stop offset="0.50" stop-color="#a0abd2"/><stop offset="0.75" stop-color="#c6cfee"/><stop offset="1.00" stop-color="#929fc3"/></linearGradient>
+  <linearGradient id="carbon" x2=".38" y2="1"><stop offset="0.00" stop-color="#50536a"/><stop offset="0.50" stop-color="#232536"/><stop offset="1.00" stop-color="#121327"/></linearGradient>
+  <filter id="shadow" x="-60%" y="-60%" width="230%" height="250%" color-interpolation-filters="sRGB">
+    <feDropShadow dx="5" dy="20" stdDeviation="13" flood-color="#8f302a" flood-opacity=".33"/>
+    <feDropShadow dx="2" dy="5" stdDeviation="3" flood-color="#8f302a" flood-opacity=".25"/>
+  </filter>
+  <filter id="lift" x="-65%" y="-65%" width="240%" height="260%" color-interpolation-filters="sRGB">
+    <feDropShadow dx="5" dy="10" stdDeviation="6" flood-color="#8f302a" flood-opacity=".44"/>
+  </filter>
+  <linearGradient id="disc" x2="1" y2=".3"><stop stop-color="#17182a"/><stop offset=".36" stop-color="#404055"/><stop offset=".54" stop-color="#171729"/><stop offset="1" stop-color="#363546"/></linearGradient>
+</defs>
+<g id="back"/><g id="front"/>
+<g class="back">
+  <path fill="url(#paper)" d="M0 0h600v332H0z"/>
+  
+  <g transform="rotate(-9 300 166)" filter="url(#shadow)">
+    <rect x="124" y="55" width="224" height="218" rx="14" fill="#be4030"/>
+    <circle cx="369" cy="176" r="124" fill="#171624"/>
+    <circle cx="369" cy="168" r="124" fill="url(#disc)"/>
+    <g transform="translate(369 168)">
+      <path d="M0 0L38 -116Q70 -105 93 -80L0 0L-38 116Q-70 105 -93 80Z" fill="#fff" opacity=".14"/>
+      <circle r="90" stroke="#858193" stroke-width="60" stroke-dasharray="0" opacity=".07"/>
+      <circle r="63" stroke="#a2a1b2" stroke-width="1.4" opacity=".44"/><circle r="69" stroke="#a2a1b2" stroke-width="1.4" opacity=".44"/><circle r="75" stroke="#a2a1b2" stroke-width="1.4" opacity=".44"/><circle r="81" stroke="#a2a1b2" stroke-width="1.4" opacity=".44"/><circle r="87" stroke="#a2a1b2" stroke-width="1.4" opacity=".44"/><circle r="93" stroke="#a2a1b2" stroke-width="1.4" opacity=".44"/><circle r="99" stroke="#a2a1b2" stroke-width="1.4" opacity=".44"/><circle r="105" stroke="#a2a1b2" stroke-width="1.4" opacity=".44"/><circle r="111" stroke="#a2a1b2" stroke-width="1.4" opacity=".44"/><circle r="117" stroke="#a2a1b2" stroke-width="1.4" opacity=".44"/>
+      <circle r="55" fill="#ffb448"/><circle r="49" fill="#ffdf6f"/><circle r="10" fill="#262236"/>
+    </g>
+    <rect x="116" y="39" width="221" height="225" rx="13" fill="#ffc6ba"/>
+    <rect x="114" y="32" width="217" height="222" rx="12" fill="url(#porcelain)" stroke="white" stroke-width="3"/>
+    <path d="M130 218H314" stroke="#dbd5e4" stroke-width="5"/>
+    <path d="M130 218H201" stroke="#39374d" stroke-width="5"/>
+    <circle cx="201" cy="218" r="8" fill="#ff6331"/>
+  </g>
+</g>
+<g class="front">
+  <g transform="translate(230 141) rotate(-9)" filter="url(#lift)">
+    <path id="note" d="M-36 -52L62 -68V29A29 22 -17 1 1 40 9V-32L-17 -23V48A29 22 -17 1 1 -39 27V-49Z" fill="#862d2b" transform="translate(3 9)"/>
+    <use href="#note" transform="translate(-3 -8)" style="filter:brightness(2.1)"/>
+    <path d="M-39 -48L62 -65V-57L-39 -40Z" fill="#ffaf86"/>
+  </g>
+</g>
+</svg>
