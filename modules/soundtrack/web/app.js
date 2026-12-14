@@ -58,9 +58,4 @@
   audio.onerror=()=>{message.textContent='无法播放此文件，请尝试其他格式。';};
   window.addEventListener('pagehide',event=>{if(!event.persisted&&url) URL.revokeObjectURL(url);});
 
-  function showApp(base){
-    audio.pause();
-    media.clear();
-    $('expand').href=base;
-    $('app').src=base;
-    $('online').hi}
+}
