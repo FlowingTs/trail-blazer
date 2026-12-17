@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:10:37.866Z",
+  "generatedAt": "2026-12-17T09:29:33.495Z",
   "generator": "scripts/build-registry.js",
   "count": 7,
   "modules": [
@@ -183,8 +183,8 @@
     {
       "id": "soundtrack",
       "name": "声轨音乐",
-      "version": "0.1.0",
-      "summary": "选择本地音频，播放音乐并管理临时队列。",
+      "version": "0.11.0",
+      "summary": "网页播放本地音乐，下载 Windows 版可搜歌、试听和下载。",
       "status": "active",
       "entry": "/trail-blazer/modules/soundtrack/web/index.html",
       "icon": null,
@@ -195,8 +195,9 @@
       "featured": true,
       "added": "2026-12-12",
       "usage": [
-        "选择一首或多首本地音频。",
-        "文件仅在本机播放，关闭工具后清空队列。"
+        "网页版可选择设备上的音频播放。",
+        "下载 Windows 安装器，选择空目录安装。",
+        "退出后在开始菜单选择「卸载声轨音乐」。"
       ],
       "source": {
         "repo": "https://github.com/LiuKay/musicdl-soundtrack",
@@ -208,7 +209,17 @@
         "notice": "/trail-blazer/modules/soundtrack/web/vendor/LICENSE.txt"
       },
       "guestQuota": null,
-      "download": null,
+      "download": {
+        "url": "/trail-blazer/modules/soundtrack/dist/TrailBlazer-Soundtrack-0.11.0.exe",
+        "version": "0.11.0",
+        "size": 124568,
+        "platforms": [
+          "Windows x64"
+        ],
+        "available": true,
+        "public": true,
+        "sha256": "7f849a49dd21078ac0a780cfbba5b308238fd7c56fe43f336b988a3b35b3d49b"
+      },
       "owner": "Trail Blazer",
       "localPlaybackOnly": true
     },

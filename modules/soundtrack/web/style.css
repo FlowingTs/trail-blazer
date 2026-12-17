@@ -11,6 +11,14 @@ h1{font-size:clamp(40px,5.33vw,147px);font-weight:530;line-height:1.06;letter-sp
 header p{font-size:1.12em;margin:1.1em 0 1.55em}
 #launch{min-width:12em;justify-content:space-between;min-height:3.4em}
 #status{display:block;margin-top:1.2em}
+.desktop{border-top:1px solid var(--line);margin-top:1.7em;padding-top:1.6em}
+.desktop h2{margin-top:.45em}
+.desktop p{font-size:1em;margin:.6em 0 1em}
+.desktop .button{margin-bottom:.7em;text-decoration:none}
+.desktop small{display:block}
+.desktop details{margin-top:.9em;font-size:.92em;color:var(--sub)}
+.desktop summary{cursor:pointer;color:var(--ink)}
+.desktop details a{text-decoration:underline}
 main section{margin:clamp(30px,5dvh,82px) 0;border-top:1px solid var(--line);padding-top:clamp(22px,3.7dvh,68px)}
 #message{margin:.7em 0 .3em}
 #player{margin-top:1.6em}

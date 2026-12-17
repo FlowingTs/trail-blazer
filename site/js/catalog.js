@@ -224,7 +224,7 @@
   }
   function download(m) {
     if (!ready(m)) return;
-    if (!window.TB.canDownload(m.id).ok) {
+    if (m.download.public!==true && !window.TB.canDownload(m.id).ok) {
       toast('请先在右上角登录，再下载安装包。');
       $('#login-btn').focus();
       return;
