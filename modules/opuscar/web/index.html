@@ -29,6 +29,9 @@
         <img id="still" alt="">
         <svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
       </button>
+      <video id="film" controls playsinline preload="none" hidden></video>
+      <div class="line filmbar"><button id="watch" type="button">▶ 播放样片</button><a id="original" target="_blank" rel="noopener noreferrer">LemoLab 原片 ↗</a></div>
+      <small id="notice" role="status"></small>
       <div class="caption" aria-live="polite"><small id="type"></small><h1 id="name"></h1><p id="tip"></p></div>
       <section id="rhythm" aria-label="分镜节奏">
         <div class="line"><h3>分镜节奏</h3><small id="spec"></small></div>
@@ -64,13 +67,14 @@
   </aside>
   <section class="manuscript">
     <div class="line"><h1>Agent 任务书</h1><small>Markdown</small></div>
-    <p>可直接编辑，完成后复制或下载给 Agent。</p>
+    <p>将三份草稿一起交给 Agent，以任务书为准继续细化。只发任务书也可以，Agent 会创建缺少的文件。</p>
+    <nav id="files" aria-label="交付文件"></nav>
     <textarea id="text" aria-label="可编辑的方案" spellcheck="false"></textarea>
-    <div class="line actions"><small role="status" id="msg"></small><button class="outline" id="save">下载 .md ↓</button><button id="copy" class="main">复制方案</button></div>
+    <div class="line actions"><small role="status" id="msg"></small><button class="outline" id="save">下载 .md ↓</button><button id="copy" class="main">复制当前</button><button id="pack" class="main">全部下载 ZIP ↓</button></div>
   </section>
 </article>
 <dialog id="enlarge" aria-label="参考画面"><button aria-label="收起参考画面">×</button><img alt=""></dialog>
 <script src="../../../site/js/bridge.js" data-module="opuscar"></script>
-<script src="vendor/styles.js"></script><script src="plan.js"></script><script src="app.js"></script>
+<script src="vendor/styles.js"></script><script src="plan.js"></script><script src="delivery.js"></script><script src="app.js"></script>
 </body>
 </html>

@@ -7,13 +7,43 @@
  let edited=false;
  const list=$('list');
  for(const cat of new Set(window.styles.map(s=>s.cat))) $('cat').add(new Option(cat,cat));
+ const gallery='https://lemomo-ai.github.io/lemo-opuscar/';
+ const cover=(s,large=true)=>s.pic?'vendor/'+s.pic:gallery+'media/thumb/'+s.slug+(large?'-960.webp':'-480.webp');
  function art(s,full=false){
-   if(s.pic){const img=new Image();img.alt=full?s.cn+'参考画面':'';img.loading=full?'eager':'lazy';img.src='vendor/'+s.pic;return img;}
-   const box=document.createElement('span');
-   box.className='tile';box.textContent=full?s.cn:s.cn.slice(0,2);
-   if(full){const tag=document.createElement('small');tag.textContent='风格文字卡 · 暂无样片';box.append(tag);}
-   return box;
+   const img=new Image();
+   img.alt=full?s.cn+'参考画面':'';
+   img.loading=full?'eager':'lazy';
+   img.referrerPolicy='no-referrer';
+   img.onerror=()=>{
+     if(full && !s.pic && img.src===cover(s)){img.src=cover(s,false);return;}
+     const box=document.createElement('span');
+     box.id=img.id;box.className='tile';box.textContent=full?'封面加载失败 · 可尝试播放样片':s.cn;
+     if(img.id==='still')$('monitor').disabled=true;
+     img.replaceWith(box);
+   };
+   img.src=cover(s,full);
+   return img;
  }
+ const film=$('film');
+ function stopFilm(){
+   film.pause();film.removeAttribute('src');film.load();
+   film.hidden=true;$('monitor').hidden=false;
+   $('watch').textContent='▶ 播放样片';
+   $('notice').textContent='';
+ }
+ $('watch').onclick=()=>{
+   if(!film.hidden){stopFilm();return;}
+   $('monitor').hidden=true;film.hidden=false;
+   $('watch').textContent='返回封面';
+   $('notice').textContent='正在加载官方样片…';
+   film.src='https://lemomo-ai.github.io/lemo-opuscar-films/'+selected.slug+'.mp4';
+   film.play().catch(e=>{if(e.name==='NotAllowedError')$('notice').textContent='请点播放器内的播放键。';});
+ };
+ film.onplaying=()=>{$('notice').textContent='';};
+ film.onerror=()=>{
+   if(!film.hasAttribute('src'))return;
+   stopFilm();$('notice').textContent='样片加载失败，请检查网络或打开 LemoLab 原片。';
+ };
  function brief(){
    const data={};
    for(const key of ['topic','aud','notes','dur','sound']) data[key]=$(key).value.trim();
@@ -55,7 +85,10 @@
    $('type').textContent=s.cat+'　/　'+s.en;
    $('tip').textContent=s.dir+'。';
    const el=art(s,true);el.id='still';$('still').replaceWith(el);
-   $('monitor').disabled=!s.pic;
+   $('monitor').disabled=false;
+   if(!film.hidden)stopFilm();
+   $('notice').textContent='';
+   $('original').href=gallery+'zh/styles/'+s.slug+'/';
    for(const btn of list.querySelectorAll('button')) btn.setAttribute('aria-pressed',String(btn.dataset.id===s.slug));
    rhythm();
  }
@@ -71,7 +104,7 @@
  $('next').onclick=()=>step(1);
  $('monitor').onclick=()=>{
    const dialog=$('enlarge');
-   dialog.querySelector('img').src='vendor/'+selected.pic;
+   dialog.querySelector('img').src=$('still').src;
    dialog.querySelector('img').alt=selected.cn+'参考画面';
    dialog.showModal();
  };
@@ -96,7 +129,7 @@
    $('nothing').hidden=!!matches.length;
    $('prev').disabled=$('next').disabled=matches.length<2;
    if(matches.length)choose(matches.includes(selected)?selected:matches[0]);
-   else $('position').textContent='0 / 0';
+   else {stopFilm();$('position').textContent='0 / 0';}
    $('brief').querySelector('.main').disabled=!matches.length;
    list.scrollTop=list.scrollLeft=0;
    const active=list.querySelector('[aria-pressed=true]');
@@ -135,15 +168,34 @@
      $('chapters').append(jump);
    }
  }
+ let files,current;
+ function openFile(name){
+   current=name;
+   $('text').value=files[name];
+   $('text').scrollTop=0;
+   $('text').ariaLabel='编辑 '+name;
+   $('msg').textContent='';
+   for(const button of $('files').children)button.setAttribute('aria-pressed',String(button.dataset.name===name));
+   chapters();
+ }
  $('brief').onsubmit=e=>{
    e.preventDefault();
    if(!matches.length)return;
    const data=brief();
-   $('text').value=plan(selected,data);
+   stopFilm();
+   files=drafts(selected,data);
+   $('files').replaceChildren();
+   Object.keys(files).forEach((name,i)=>{
+     const btn=document.createElement('button'),small=document.createElement('small');
+     btn.dataset.name=name;btn.textContent=['任务书','创作方案','分镜表'][i];
+     small.textContent=name;btn.append(small);
+     btn.onclick=()=>openFile(name);
+     $('files').append(btn);
+   });
+   openFile('BRIEF.md');
    $('poster').replaceChildren(art(selected,true));
    $('result-name').textContent=selected.cn;
    $('summary').textContent=data.dur+' 秒　/　'+data.ratio;
-   chapters();
    edited=false;$('msg').textContent='';
    $('editor').hidden=true;$('result').hidden=false;
    $('text').scrollTop=0;$('back').focus();window.TB?.setDirty?.(true);
@@ -153,8 +205,9 @@
    $('result').hidden=true;$('editor').hidden=false;
    $('topic').focus();
  };
- $('text').oninput=()=>{chapters();edited=true;$('msg').textContent='已编辑';window.TB?.setDirty?.(true);};
- function done(msg){edited=false;$('msg').textContent=msg;window.TB?.setDirty?.(false);}
+ $('text').oninput=()=>{files[current]=$('text').value;chapters();edited=true;$('msg').textContent='已编辑';window.TB?.setDirty?.(true);};
+ function done(msg){$('msg').textContent=msg;}
+ function savedAll(msg){edited=false;$('msg').textContent=msg;window.TB?.setDirty?.(false);}
  $('copy').onclick=async()=>{
    try{await navigator.clipboard.writeText($('text').value);done('已复制，可粘贴给 Agent');}
    catch{$('text').select();$('msg').textContent='请按 Ctrl+C 复制';}
@@ -162,7 +215,15 @@
  $('save').onclick=()=>{
    const link=document.createElement('a');
    link.href=URL.createObjectURL(new Blob([$('text').value],{type:'text/markdown;charset=utf-8'}));
-   link.download='opuscar-'+selected.slug+'.md';link.click();
+   link.download=current;link.click();
    setTimeout(()=>URL.revokeObjectURL(link.href),5000);done('已发起下载');
+ };
+ $('pack').onclick=()=>{
+   const link=document.createElement('a');
+   link.href=URL.createObjectURL(archive(files));
+   link.download='opuscar-'+selected.slug+'.zip';
+   link.click();
+   setTimeout(()=>URL.revokeObjectURL(link.href),5000);
+   savedAll('已打包 3 份文件');
  };
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:50:05.500Z",
+  "generatedAt": "2026-12-17T07:10:37.866Z",
   "generator": "scripts/build-registry.js",
   "count": 7,
   "modules": [
@@ -93,7 +93,7 @@
     {
       "id": "opuscar",
       "name": "短片方案生成器",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "summary": "选一种影像风格，生成可交给 Agent 的分镜方案。",
       "status": "active",
       "entry": "/trail-blazer/modules/opuscar/web/index.html",
@@ -105,9 +105,9 @@
       "featured": true,
       "added": "2026-12-12",
       "usage": [
-        "从 15 类风格中选择一种，可按中英文名称搜索。",
+        "从 15 类风格中选择一种，联网可播放官方样片。",
         "填写主题和素材，或留空生成可重复使用的模板。",
-        "预览并复制方案或下载 Markdown，交给 Agent。默认只生成方案，制作成片需切换交付目标。"
+        "下载 ZIP 并解压，将任务书、创作方案和分镜表一起交给 Agent 细化。网站只生成草稿。"
       ],
       "source": {
         "repo": "https://github.com/lemomo-ai/lemo-opuscar",
