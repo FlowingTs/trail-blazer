@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>视频创作</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<aside>
+<header><h1 id="brand"></h1><small id="count"></small></header>
+<input type="search" id="search" placeholder="搜索名称、分类或镜头 ID" aria-label="搜索动效">
+<div class="row"><select id="group" aria-label="动效分类"><option value="">全部分类</option></select><button id="stars" aria-pressed="false">☆ 收藏</button></div>
+<div id="list"></div>
+</aside>
+<section id="center">
+<header><small id="meta"></small><a id="gallery" target="_blank" rel="noopener">官方画廊 ↗</a></header>
+<video controls playsinline muted loop preload="metadata" aria-label="官方动效预览"></video>
+<p id="state" role="status"></p>
+<div id="selection">
+<div class="row"><h2 id="title"></h2><button id="star" aria-label="收藏当前镜头">☆</button></div>
+<small id="slug"></small>
+<div class="row"><button id="prev" aria-label="上一镜">←</button><button id="next" aria-label="下一镜">→</button><button class="primary" id="add">＋ 加入时间线</button></div>
+</div>
+<header class="track"><h3>镜头时间线</h3><small id="total"></small></header>
+<div id="timeline"></div>
+</section>
+<section class="project">
+<header><h3>创作设定</h3><button id="import">导入短片方案</button></header>
+<label>片名<input id="topic" maxlength="150" placeholder="输入创作主题"></label>
+<label><span id="brief"></span><textarea rows="5" id="copy"></textarea></label>
+<div class="columns"><label>画幅<select id="ratio"><option>16:9</option><option>9:16</option><option>1:1</option></select></label><label>强调色<input id="color" type="color" value="#b0c8ff"></label></div>
+<label>字幕<select id="subtitle"><option>中文</option><option>中英双语</option><option>无字幕</option></select></label>
+<label id="audioRow">配音试听 · 文件仅在本机使用<input type="file" id="audio" accept="audio/*"></label>
+<audio controls hidden></audio>
+<p id="hint" role="status"></p>
+<button id="export" class="primary">下载 Agent 项目包 ↓</button>
+<p>含任务书、镜头表与项目参数。由本地 Agent 制作成片，预览不随包分发。</p>
+<details><summary>本地安装与工作台</summary>
+<p>准备 Git、Node.js 22+、Python 3.10+、FFmpeg 和本地 Agent。Windows 请安装 Git Bash，部分脚本建议用 WSL。</p>
+<p>解压到自选位置。Windows 双击 install.cmd 安装 Codex 技能，再运行 start.cmd 打开工作台。首次需联网。uninstall.cmd 仅移除技能链接，保留工程。其他平台及 Claude Code 见包内说明。</p>
+<button id="local">下载本地管理工具 ↓</button></details>
+<footer><span id="license"></span> · <a href="LICENSE.txt" target="_blank" rel="noopener">许可</a><br><a id="source" target="_blank" rel="noopener">Vincent Wei ↗</a></footer>
+</section>
+</main>
+<script src="../../../site/js/bridge.js" data-module="video-shotcraft"></script>
+<script src="catalog.js"></script><script src="package.js"></script><script src="studio.js"></script>
+</html>

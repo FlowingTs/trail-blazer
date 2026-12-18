@@ -207,6 +207,13 @@
  };
  $('text').oninput=()=>{files[current]=$('text').value;chapters();edited=true;$('msg').textContent='已编辑';window.TB?.setDirty?.(true);};
  function done(msg){$('msg').textContent=msg;}
+ $('share').onclick=()=>{
+   const b=brief();
+   try{
+     localStorage.setItem('tb.bench.film',JSON.stringify({topic:b.topic,ratio:b.ratio.split(' ')[0],text:Object.values(files).join('\n\n')}));
+     savedAll('已存本机。在产品或口播工作室点「导入短片方案」。');
+   }catch{done('本机存储失败，请下载 ZIP。');}
+ };
  function savedAll(msg){edited=false;$('msg').textContent=msg;window.TB?.setDirty?.(false);}
  $('copy').onclick=async()=>{
    try{await navigator.clipboard.writeText($('text').value);done('已复制，可粘贴给 Agent');}

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T09:29:33.495Z",
+  "generatedAt": "2026-12-18T04:37:55.201Z",
   "generator": "scripts/build-registry.js",
-  "count": 7,
+  "count": 9,
   "modules": [
     {
       "id": "demo-text-tool",
@@ -255,6 +255,52 @@
         "limit": 3,
         "unit": "次/天"
       },
+      "download": null,
+      "owner": "Trail Blazer"
+    },
+    {
+      "id": "video-shotcraft",
+      "name": "产品动效工作室",
+      "version": "0.1.0",
+      "summary": "Shotcraft · 选镜头、排节奏，导出产品短片方案。",
+      "status": "active",
+      "entry": "/trail-blazer/modules/video-shotcraft/web/index.html",
+      "icon": "/trail-blazer/modules/video-shotcraft/assets/cover.svg",
+      "shortcuts": [],
+      "category": "视频创作",
+      "cover": "/trail-blazer/modules/video-shotcraft/assets/cover.svg",
+      "featured": false,
+      "added": "2026-12-18",
+      "usage": [
+        "预览官方动效，收藏或加入时间线。",
+        "调整顺序、时长和画面要求。",
+        "下载项目 ZIP，解压交给本地 Agent 制作。"
+      ],
+      "source": null,
+      "guestQuota": null,
+      "download": null,
+      "owner": "Trail Blazer"
+    },
+    {
+      "id": "video-talkcraft",
+      "name": "口播动效工作室",
+      "version": "0.1.0",
+      "summary": "Talkcraft · 为口播稿编排动效，商用需授权。",
+      "status": "active",
+      "entry": "/trail-blazer/modules/video-talkcraft/web/index.html",
+      "icon": "/trail-blazer/modules/video-talkcraft/assets/cover.svg",
+      "shortcuts": [],
+      "category": "视频创作",
+      "cover": "/trail-blazer/modules/video-talkcraft/assets/cover.svg",
+      "featured": false,
+      "added": "2026-12-18",
+      "usage": [
+        "预览官方动效，收藏或加入时间线。",
+        "调整顺序、时长和画面要求。",
+        "下载项目 ZIP，解压交给本地 Agent 制作。"
+      ],
+      "source": null,
+      "guestQuota": null,
       "download": null,
       "owner": "Trail Blazer"
     }

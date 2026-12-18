@@ -63,6 +63,8 @@ button,a{color:inherit;-webkit-tap-highlight-color:transparent}
 .data{background-image:url(assets/field/instruments/data.webp)}
 .lens{background-image:url(assets/field/instruments/lens.webp)}
 .layers{background-image:url(assets/field/instruments/layers.webp)}
+.cine{background-image:url(assets/field/instruments/cine.webp)}
+.mic{background-image:url(assets/field/instruments/mic.webp)}
 :is(button,.module-item):is(:hover,:focus-visible,:focus-within) .instrument,.find:focus-within .instrument{--frame:15}
 .actions-field{gap:clamp(26px,2.7vw,85px);font-size:clamp(15px,1.02vw,28px);font-weight:520;letter-spacing:.035em}
 .topline button{height:max(44px,2.85em);gap:.65em;position:relative;white-space:nowrap}
@@ -249,6 +251,10 @@ body.paused .object,body:not(.gpu) .object{cursor:default}
 .layout-switch button[aria-pressed=true] .line{stroke-width:1.8}
 #pick-more{gap:.42em;min-height:44px}
 #pick-more .line{width:1.12em;height:1.12em}
+#film-transfer:not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:1em;padding:1.4em 0;border-top:1px solid #444;font-size:clamp(14px,1vw,23px)}
+#film-transfer strong{margin-right:auto;overflow-wrap:anywhere}
+#film-transfer button{padding:.65em .85em;border:1px solid #555;border-radius:6px}
+#film-transfer button:hover{background:#eee;color:black}
 #results{display:grid;align-content:start;align-items:stretch}
 [data-layout=gallery] #results{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:3.4vw}
 .tools-row{--title:clamp(22px,1.73vw,50px);--body:clamp(14px,.96vw,25px);--small:clamp(13px,.92vw,24px)}
@@ -260,6 +266,8 @@ body.paused .object,body:not(.gpu) .object{cursor:default}
 }
 [data-layout=gallery] .sample{width:clamp(96px,min(12.8vw,17svh),350px);margin-bottom:1.15svh}
 @media(min-width:1200px){
+  #drawer[data-layout=gallery] #results:has(>:nth-child(9)){grid-template-columns:repeat(5,minmax(0,1fr));column-gap:1.8vw}
+  #drawer[data-layout=gallery] #results:has(>:nth-child(9)) .tools-row{--title:clamp(19px,1.34vw,42px);--body:clamp(13px,.78vw,21px);--small:clamp(12px,.78vw,22px)}
   [data-layout=gallery] #results:has(>:nth-child(7)){
     grid-template-columns:repeat(4,minmax(0,1fr));column-gap:2.5vw
   }
