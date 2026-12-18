@@ -1,8 +1,30 @@
 {
-  "generatedAt": "2026-12-18T04:37:55.201Z",
+  "generatedAt": "2026-12-18T08:11:23.767Z",
   "generator": "scripts/build-registry.js",
-  "count": 9,
+  "count": 10,
   "modules": [
+    {
+      "id": "ai-radar",
+      "name": "AI 情报站",
+      "version": "0.1.0",
+      "summary": "追踪 AI 热点、精选资讯和行业日报，收藏灵感或创建短片选题。",
+      "status": "active",
+      "entry": "/trail-blazer/modules/ai-radar/web/index.html",
+      "icon": "/trail-blazer/modules/ai-radar/assets/cover.svg",
+      "shortcuts": [],
+      "category": "AI 探索",
+      "cover": "/trail-blazer/modules/ai-radar/assets/cover.svg",
+      "featured": false,
+      "added": "2026-12-18",
+      "usage": [
+        "选择热点、精选或刊物，点击标题阅读来源。",
+        "收藏保存在当前浏览器，选题可带入短片方案生成器。"
+      ],
+      "source": null,
+      "guestQuota": null,
+      "download": null,
+      "owner": "Trail Blazer"
+    },
     {
       "id": "demo-text-tool",
       "name": "文本工具",

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<defs>
+<linearGradient id="m" x2=".75" y2="1"><stop stop-color="#555"/><stop offset=".17" stop-color="white"/><stop offset=".36" stop-color="#777"/><stop offset=".48" stop-color="#222"/><stop offset=".66" stop-color="#eee"/><stop offset=".91" stop-color="#444"/><stop offset="1" stop-color="#ddd"/></linearGradient>
+<radialGradient id="g"><stop stop-color="#333"/><stop offset=".9" stop-color="#090909"/><stop offset="1" stop-color="#555"/></radialGradient>
+<linearGradient id="s" x2="1" y2=".3"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="#ddd" stop-opacity=".78"/></linearGradient>
+</defs>
+<g transform="translate(120 119) rotate(-28) scale(1 .83)">
+<circle cx="-7" cy="15" r="106" fill="url(#m)" stroke="#777"/>
+<circle cx="-6.5" cy="14" r="106" fill="url(#m)" stroke="#777"/>
+<circle cx="-6" cy="13" r="106" fill="url(#m)" stroke="#222"/>
+<circle cx="-5.5" cy="12" r="106" fill="url(#m)" stroke="#777"/>
+<circle cx="-5" cy="11" r="106" fill="url(#m)" stroke="#777"/>
+<circle cx="-4.5" cy="10" r="106" fill="url(#m)" stroke="#777"/>
+<circle cx="-4" cy="9" r="106" fill="url(#m)" stroke="#777"/>
+<circle cx="-3.5" cy="8" r="106" fill="url(#m)" stroke="#777"/>
+<circle cx="-3" cy="7" r="106" fill="url(#m)" stroke="#222"/>
+<circle cx="-2.5" cy="6" r="106" fill="url(#m)" stroke="#777"/>
+<circle cx="-2" cy="5" r="106" fill="url(#m)" stroke="#777"/>
+<circle cx="-1.5" cy="4" r="106" fill="url(#m)" stroke="#777"/>
+<circle cx="-1" cy="3" r="106" fill="url(#m)" stroke="#777"/>
+<circle cx="-0.5" cy="2" r="106" fill="url(#m)" stroke="#222"/>
+<circle r="106" fill="url(#m)" stroke="#ddd"/><circle r="99" fill="#111" stroke="white"/><circle r="95" fill="url(#g)" stroke="url(#m)" stroke-width="5"/>
+<g fill="none" stroke="#aaa"><circle r="86" stroke-width="6" stroke-dasharray="1 6.5"/><circle r="73"/><circle r="48"/><circle r="23"/><path d="M-79 0H79M0-79V79"/></g>
+<g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/><path d="M0 0L-77-15A79 79 0 0 1 0-79Z" fill="url(#s)"/><path stroke="white" stroke-width="3" d="M0 0V-79"/></g>
+<circle r="7" fill="url(#m)"/><g fill="white"><circle cx="42" cy="-32" r="6"/><circle cx="-27" cy="19" r="5"/><circle cx="23" cy="61" r="4"/></g></g></svg>

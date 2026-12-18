@@ -64,6 +64,7 @@ button,a{color:inherit;-webkit-tap-highlight-color:transparent}
 .lens{background-image:url(assets/field/instruments/lens.webp)}
 .layers{background-image:url(assets/field/instruments/layers.webp)}
 .cine{background-image:url(assets/field/instruments/cine.webp)}
+.instrument.radar{background:center/contain no-repeat url("/trail-blazer/modules/ai-radar/assets/cover.svg")}
 .mic{background-image:url(assets/field/instruments/mic.webp)}
 :is(button,.module-item):is(:hover,:focus-visible,:focus-within) .instrument,.find:focus-within .instrument{--frame:15}
 .actions-field{gap:clamp(26px,2.7vw,85px);font-size:clamp(15px,1.02vw,28px);font-weight:520;letter-spacing:.035em}

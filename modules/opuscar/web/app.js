@@ -1,6 +1,11 @@
 'use strict';
 {
  const $=id=>document.getElementById(id);
+ const incoming=new URLSearchParams(location.hash.slice(1));
+ if(incoming.has('topic')&&/^https:\/\/aihot\.news\//.test(incoming.get('source'))){
+   $('topic').value=incoming.get('topic').slice(0,240);
+   $('notes').value='选题来源（AIHOT） '+incoming.get('source').split(/\s/)[0]+'\n请核实原始报道，独立撰写。商用或客户交付前须取得授权。';
+ }
  const lead=['glass-product','silent-film','ink-wash','blueprint','spy-titles','ukiyoe','one-bit-dither','firefly-pointillism','bauhaus-shapes','tilt-shift'];
  const catalog=[...lead.map(key=>window.styles.find(s=>s.slug===key)).filter(Boolean),...window.styles.filter(s=>!lead.includes(s.slug))];
  let selected=catalog[0],matches=catalog,segment=0;
